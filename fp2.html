@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hostel Facilities</title>
+
+<style>
+body{
+    background-image: url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+.form-container{
+    background:#fff;
+    padding:50px;
+    max-width:550px;
+    margin:auto;
+    border-radius:15px
+}
+select,button{
+    width:100%;
+    padding:12px;
+    margin-top:15px
+}
+.register-btn{
+    background:black;
+    color:#fff;
+    border:none;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer
+}
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.5);
+    justify-content:center;
+    align-items:center
+}
+.modal-content{
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    text-align:center
+}
+
+.modal-buttons{margin-top:20px}
+.confirm-btn{background:#28a745;color:#fff;border:none;padding:10px 20px}
+.wait-btn{background:#dc3545;color:#fff;border:none;padding:10px 20px}
+</style>
+</head>
+
+<body>
+
+<div class="form-container">
+<h2 style="text-align:center">Facilities</h2>
+
+<form onsubmit="openModal(event)">
+
+<label><b>Room Type:</b></label>
+<select id="room" select required>
+<option value="">Select</option>
+<option>AC</option>
+<option>NON-AC</option>
+</select>
+<br>
+<label><b>Room Sharing:</b></label>
+<select id="sharing" select required>
+<option value="">Select</option>
+<option>Single</option>
+<option>Double</option>
+<option>Triple</option>
+<option>Quadruple/option>
+</select>
+<br>
+<label><b>Food Category:</b></label>
+<select id="food" select required>
+<option value="">Select</option>
+<option>Vegetarian</option>
+<option>Non-Vegetarian</option>
+</select>
+<br>
+<label><b>Health Condition:</b></label>
+<select id="health" select required>
+<option value="">Select</option>
+<option>Good</option>
+<option>Fair</option>
+<option>Poor</option>
+</select>
+<br>
+<label><b>GYM:</b></label>
+<select id="gym" select required>
+<option value="">Select</option>
+<option>Required</option>
+<option>Not Required</option>
+</select>
+<br>
+<button class="register-btn">Register for Hostel</button>
+</form>
+</div>
+
+<div class="modal" id="modal">
+<div class="modal-content">
+<h3>Confirm Registration</h3>
+<p>Are you sure?</p>
+<div class="modal-buttons">
+<button class="confirm-btn" onclick="saveForm2()">Confirm</button>
+<button class="wait-btn" onclick="closeModal()">Wait</button>
+</div>
+</div>
+</div>
+
+<script>
+function openModal(e){
+    e.preventDefault();
+    document.getElementById("modal").style.display="flex";
+}
+function closeModal(){
+    document.getElementById("modal").style.display="none";
+}
+function saveForm2(){
+    const data={
+        room:room.value,
+        sharing:sharing.value,
+        food:food.value,
+        health:health.value,
+        gym:gym.value
+    };
+    localStorage.setItem("form2",JSON.stringify(data));
+    window.location.href="success.html";
+}
+</script>
+
+</body>
+</html>

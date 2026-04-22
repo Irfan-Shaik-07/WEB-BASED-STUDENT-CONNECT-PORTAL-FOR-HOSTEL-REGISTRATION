@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Boys Hostels Near Universities </title>
+
+<style>
+body{
+    background-image: url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Border for all divs */
+div {
+    border: 2px solid black;
+}
+
+/* Header */
+.header {
+display: flex;
+align-items: center;
+background-color: rgba(0,0,0,0.8);
+color: white;
+padding: 15px 25px;
+position: relative;
+border-radius: 8px;
+margin-bottom: 20px;
+}
+
+.logo {
+width: 60px;
+height: 60px;
+border: 3px solid white;
+}
+
+.title {
+position: absolute;
+left: 50%;
+transform: translateX(-50%);
+margin: 0;
+font-size: 28px;
+}
+
+/* Navigation */
+.nav {
+background-color: rgba(0,0,0,0.8);
+padding: 15px 0;
+text-align: center;
+border-radius: 8px;
+margin-bottom: 30px;
+}
+
+/* Separate section borders */
+.college-container {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 25px;
+padding: 30px;
+background: rgba(255,255,255,0.9);
+border-radius: 12px;
+margin-bottom: 30px;
+border: 4px solid black;   /* Colleges Section Border */
+}
+
+.services {
+background: rgba(255,255,255,0.9);
+margin: 30px 0;
+padding: 40px;
+border-radius: 12px;
+text-align: center;
+border: 4px solid black;   /* Services Section Border */
+}
+
+.contact {
+background: rgba(0,0,0,0.85);
+color: white;
+padding: 40px;
+border-radius: 12px;
+text-align: center;
+border: 4px solid black;   /* Contact Section Border */
+}
+
+.nav a {
+color: white;
+text-decoration: none;
+margin: 0 25px;
+font-weight: bold;
+font-size: 16px;
+}
+
+.college-card {
+background: #f9f9f9;
+width: 250px;
+height: 350px;
+text-align: center;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+border: 2px solid black;
+}
+
+.college-card img {
+width: 220px;
+height: 180px;
+object-fit: cover;
+border: 4px solid black;
+border-radius: 8px;
+margin-bottom: 15px;
+}
+
+.college-card button {
+padding: 10px 15px;
+background: black;
+color: white;
+border: none;
+cursor: pointer;
+border-radius: 5px;
+}
+
+.college-card button:hover {
+background: #333;
+}
+
+.service-item {
+padding: 20px;
+border: 3px solid black;
+margin: 15px;
+border-radius: 8px;
+background: #f9f9f9;
+}
+
+.contact h2 {
+margin-bottom: 20px;
+}
+
+.contact-info {
+background: rgba(255,255,255,0.1);
+padding: 20px;
+border-radius: 8px;
+display: inline-block;
+}
+
+.contact p {
+margin: 8px 0;
+}
+
+</style>
+</head>
+
+<script>
+function selectCollege(collegeName, page){
+    localStorage.setItem("selectedCollege", collegeName);
+    window.location.href = page;
+}
+</script>
+
+<body>
+
+<div class="header">
+<img src="https://static.vecteezy.com/system/resources/previews/044/596/032/non_2x/search-icon-in-black-background-interface-logo-vector.jpg" class="logo">
+<h1 class="title">Boys Hostels Near Universities AP</h1>
+</div>
+
+<div class="nav">
+<a href="#">Home</a>
+<a href="#colleges">Colleges</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</div>
+
+<section id="colleges" class="college-container">
+
+<div class="college-card">
+<img src="https://play-lh.googleusercontent.com/ngkkbYs5-ICeg1Xv7TqNxQXxIT0xJC-6hsNViWZEiZe9RPjtk81FM8KId37yESiN2xc=w600-h300-pc0xffffff-pd">
+<h3>VFSTR</h3>
+<button onclick="selectCollege('VFSTR','vfstr.html')">View Hostels</button>
+</div>
+
+<div class="college-card">
+<img src="https://image-static.collegedunia.com/public/image/06-11:59-KL-Unversity-logo.png">
+<h3>KL</h3>
+<button onclick="selectCollege('KL University','kl.html')">View Hostels</button>
+</div>
+
+<div class="college-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUoko4aGH9-9mtvI8DS5KYIiDSXtUm9QiN5g&s">
+<h3>SRM-AP</h3>
+<button onclick="selectCollege('SRM-AP','srm.html')">View Hostels</button>
+</div>
+
+<div class="college-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmsNoOgftuzicjJIz5RZ4_7t91R_c45n-isA&s">
+<h3>VIT-AP</h3>
+<button onclick="selectCollege('VIT-AP','vit.html')">View Hostels</button>
+</div>
+
+</section>
+
+<section id="services" class="services">
+<h2>Our Services</h2>
+
+<div class="service-item">
+<h3>24/7 Hostel Assistance</h3>
+<p>Round the clock support for students staying in hostels.</p>
+</div>
+
+<div class="service-item">
+<h3>Online Room Booking</h3>
+<p>Easy and secure online room booking near universities.</p>
+</div>
+
+<div class="service-item">
+<h3>Food & Maintenance</h3>
+<p>Quality food services and regular maintenance support.</p>
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+
+<div class="contact-info">
+<p><strong>Boys Hostel Service Near Universities</strong></p>
+<p>Tenali, Andhra Pradesh, India</p>
+<p>📞 +91-9080706050</p>
+<p>📧 info@boyshostelservice.in</p>
+<p>🕒 Available 24/7</p>
+</div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM-AP Hostels</title>
+
+<style>
+body{
+    background-image: url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.header{
+    text-align:center;
+    color:white;
+    background:rgba(0,0,0,0.7);
+    padding:20px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:260px;
+    text-align:center;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.card img{
+    width:220px;
+    height:160px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:black;
+    color:white;
+    text-decoration:none;
+    margin-top:10px;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#00bfff;
+}
+
+.back{
+    text-align:center;
+    margin-bottom:30px;
+}
+</style>
+</head>
+<script>
+function selectHostel(hostelName){
+    localStorage.setItem("selectedHostel", hostelName);
+    window.location.href = "fp.html";
+}
+</script>
+
+<body>
+
+<div class="header">
+    <h1>SRM-AP Boys Hostels</h1>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://thumbs.dreamstime.com/b/boy-s-hostel-vnit-nagpur-india-179489108.jpg">
+        <h3>SRM Hostel 1</h3>
+        <a href="#" class="btn" onclick="selectHostel('SRM Hostel 1')">Apply Now</a>
+    </div>
+
+    <div class="card">
+        <img src="https://thumbs.dreamstime.com/z/boys-hostel-outside-view-near-private-engineering-collage-india-57510907.jpg">
+        <h3>SRM Hostel 2</h3>
+        <a href="#" class="btn" onclick="selectHostel('SRM Hostel 2')">Apply Now</a>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr1BIUijMbnKim8q9Df9xfZewXaB4hVCLa8A&s">
+        <h3>SRM Hostel 3</h3>
+        <a href="#" class="btn" onclick="selectHostel('SRM Hostel 3')">Apply Now</a>
+    </div>
+
+</div>
+
+<div class="back">
+    <a href="batch12.html" class="btn">Back to Home</a>
+</div>
+
+</body>
+</html>
